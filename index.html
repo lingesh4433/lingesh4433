@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #263247;
+    line-height: 1.7;
+}
+
+header {
+    background: #14213d;
+    color: white;
+    padding: 18px;
+    text-align: center;
+}
+
+nav {
+    background: #243b64;
+    padding: 12px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffc857;
+}
+
+.hero {
+    background: linear-gradient(120deg, #243b64, #5375aa);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+}
+
+.hero p {
+    margin-top: 10px;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 25px;
+}
+
+section {
+    background: white;
+    margin: 20px 0;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+h2 {
+    color: #243b64;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ffc857;
+    padding-bottom: 8px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+.details p {
+    margin: 8px 0;
+}
+
+footer {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.social a {
+    color: #315a9b;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+button {
+    background: #ffc857;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+@media(max-width:600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MY PERSONAL WEBSITE</h1>
+    <p>Welcome to My Portfolio</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#activities">Activities</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+    <h1>Hello, I'm YOUR NAME</h1>
+    <p>Student | Learner | Future Professional</p>
+    <p>Welcome to my personal website!</p>
+    <button onclick="document.getElementById('about').scrollIntoView()">
+        Know More
+    </button>
+</div>
+
+<div class="container">
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+    Hello! My name is YOUR NAME. I am a student
+    pursuing my education at YOUR COLLEGE NAME.
+    I am interested in learning new technologies,
+    developing my skills and achieving my goals.
+    I believe in hard work, discipline and teamwork.
+    </p>
+
+    <div class="details">
+        <p><b>Date of Birth:</b> DD/MM/YYYY</p>
+        <p><b>Gender:</b> Your Gender</p>
+        <p><b>Nationality:</b> Indian</p>
+        <p><b>Languages Known:</b> English, Hindi, Kannada</p>
+        <p><b>Address:</b> Your City, State</p>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Educational Qualifications</h2>
+    <ul>
+        <li>School: YOUR SCHOOL NAME</li>
+        <li>PUC / Diploma: YOUR COLLEGE NAME</li>
+        <li>Current Course: YOUR DEGREE / COURSE</li>
+        <li>Institution: YOUR INSTITUTION NAME</li>
+    </ul>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <ul>
+        <li>Basic Computer Knowledge</li>
+        <li>MS Office</li>
+        <li>HTML and CSS</li>
+        <li>Communication Skills</li>
+        <li>Teamwork and Leadership</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Hobbies and Interests</h2>
+    <ul>
+        <li>Reading Books</li>
+        <li>Listening to Music</li>
+        <li>Playing Sports</li>
+        <li>Travelling</li>
+        <li>Learning New Technologies</li>
+    </ul>
+</section>
+
+<section id="activities">
+    <h2>Social Activities</h2>
+    <p>
+    I actively participate in social and extracurricular
+    activities. These activities help me develop
+    confidence, leadership and teamwork.
+    </p>
+    <ul>
+        <li>Participating in college cultural events.</li>
+        <li>Taking part in sports and competitions.</li>
+        <li>Participating in environmental awareness programmes.</li>
+        <li>Helping in community and volunteering activities.</li>
+        <li>Participating in college seminars and workshops.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Achievements and Goals</h2>
+    <p><b>Achievements:</b> Add your certificates,
+    awards and accomplishments here.</p>
+    <p><b>Career Goal:</b> To become a successful
+    professional and contribute positively to society.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p><b>Email:</b> yourname@gmail.com</p>
+    <p><b>Phone:</b> Your Contact Number</p>
+
+    <div class="social">
+        <p><b>Social Media:</b></p>
+        <a href="https://www.instagram.com/">Instagram</a>
+        <a href="https://www.linkedin.com/">LinkedIn</a>
+        <a href="https://www.facebook.com/">Facebook</a>
+    </div>
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 YOUR NAME | My Personal Website</p>
+    <p>Designed using HTML, CSS and JavaScript</p>
+</footer>
+
+<script>
+alert("Welcome to my Personal Website!");
+</script>
+
+</body>
+</html>
